@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mini Empanadas Pa' los panas</title>
+  <meta name="description" content="Mini empanadas con sazón casero y excelente precio en San Felipe, Yaracuy. Pide por WhatsApp.">
+  <meta name="theme-color" content="#C8281E">
+  <link rel="icon" type="image/x-icon" href="/assets/favicons/favicon.ico">
+  <link rel="icon" type="image/png" sizes="16x16" href="/assets/favicons/favicon-16x16.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicons/favicon-32x32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/favicons/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="/assets/favicons/android-chrome-192x192.png">
+  <link rel="icon" type="image/png" sizes="512x512" href="/assets/favicons/android-chrome-512x512.png">
+  <meta name="theme-color" content="#ffffff">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Nunito:wght@400;600;800&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+
+<!-- ============ NAVBAR FIJO ============ -->
+<nav class="navbar navbar-expand-lg fixed-top" id="navbar">
+  <div class="container">
+    <a class="navbar-brand d-flex align-items-center gap-2" href="#inicio">
+      <img src="./assets/logo.jpeg" alt="Logo Mini Empanadas Pa' los panas" class="nav-logo">
+      <span class="brand-text">Pa' los panas</span>
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuNav" aria-controls="menuNav" aria-expanded="false" aria-label="Abrir menú">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="menuNav">
+      <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+        <li class="nav-item"><a class="nav-link" href="#inicio">Inicio</a></li>
+        <li class="nav-item"><a class="nav-link" href="#historia">Historia</a></li>
+        <li class="nav-item"><a class="nav-link" href="#menu">Menú</a></li>
+        <li class="nav-item"><a class="nav-link" href="#especialidades">Especialidades</a></li>
+        <li class="nav-item"><a class="nav-link" href="#resenas">Reseñas</a></li>
+        <li class="nav-item"><a class="nav-link" href="#ubicacion">Ubicación</a></li>
+      </ul>
+      <!-- Botón rápido: lleva a la sección del menú -->
+      <a class="btn btn-gold" href="#menu">Haz tu pedido</a>
+    </div>
+  </div>
+</nav>
+
+<main>
+<!-- ============ HERO ============ -->
+<section id="inicio" class="hero">
+  <div class="container">
+    <div class="row align-items-center g-4">
+      <div class="col-lg-7 text-center text-lg-start">
+        <span class="badge-red">Desde enero de 2026 en San Felipe</span>
+        <h1>Mini empanadas con sazón casero y a un precio que sí alcanza</h1>
+        <p class="lead">Calienticas, doradas y para compartir. Desde <strong>$1.70 por 10 mini empanadas</strong>. Arma tu pedido y lo recibimos por WhatsApp.</p>
+        <div class="d-flex flex-wrap gap-2 justify-content-center justify-content-lg-start">
+          <a href="#menu" class="btn btn-red btn-lg">Ver el menú</a>
+        </div>
+      </div>
+      <div class="col-lg-5 text-center">
+        <img src="./assets/logo.jpeg" alt="Mini Empanadas Pa' los panas" class="hero-logo">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ HISTORIA ============ -->
+<section id="historia" class="section">
+  <div class="container">
+    <h2 class="section-title reveal">Nuestra historia</h2>
+    <div class="row g-4 align-items-start">
+      <div class="col-lg-6 reveal">
+        <p>Todo empezó en <strong>enero de 2026</strong>, en una cocina de familia. Dos hermanas, <strong>María y Carolina</strong>, se pusieron de acuerdo en una idea sencilla: hacer empanadas pequeñas, bien rellenas y con el sabor de la casa, para que cualquiera pudiera arrancar el día con algo rico.</p>
+        <p>Hoy cada mañana madrugan, amasan, rellenan y fríen para ayudar a construir el desayuno de varias familias de San Felipe. Cada pedido se prepara con el mismo cariño con el que se cocina para los de casa.</p>
+        <p>Y por la tarde también abrimos, porque una cena rápida con unas mini empanadas nunca sobra pana.</p>
+        <figure class="hermanas">
+          <div class="foto"><img src="./assets/hermanas.jfif" alt="María y Carolina, las hermanas detrás de Mini Empanadas Pa' los panas" loading="lazy"></div>
+          <figcaption>María y Carolina</figcaption>
+        </figure>
+      </div>
+      <div class="col-lg-6">
+        <!-- Puntos clave resaltados -->
+        <blockquote class="quote reveal"><span>Mini empanadas</span> Pequeñas, crujientes y listas para repetir. Tú decides cuántas.</blockquote>
+        <blockquote class="quote reveal"><span>Sazón casero</span> Receta de hermanas, hecha cada día sin atajos.</blockquote>
+        <blockquote class="quote reveal"><span>Excelente precio</span> Desde $1.70 por 10, para que todos en casa coman.</blockquote>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ MENÚ INTERACTIVO ============ -->
+<section id="menu" class="section section-alt">
+  <div class="container">
+    <h2 class="section-title reveal">Menú y pedidos</h2>
+    <p class="section-sub reveal">Agrega tus combos, elige los sabores y envía el pedido por WhatsApp.</p>
+
+    <div class="row g-4">
+      <!-- Lista de combos -->
+      <div class="col-lg-7">
+        <div class="row g-3">
+
+          <div class="col-sm-6 reveal">
+            <article class="combo-card" data-combo="c10">
+              <!-- FOTO: cambia src por la imagen de este combo (cuadrada), p. ej. ./img/combo-10.jpg -->
+              <div class="foto"><img src="./assets/menu/10.jfif" alt="10 mini empanadas" loading="lazy"></div>
+              <h3>10 mini empanadas</h3>
+              <p class="price">$1.70</p>
+              <button class="btn btn-red w-100 js-add" type="button">Agregar</button>
+            </article>
+          </div>
+
+          <div class="col-sm-6 reveal">
+            <article class="combo-card" data-combo="c10s">
+              <!-- FOTO: cambia src por la imagen de este combo (cuadrada), p. ej. ./img/combo-10-salsas.jpg -->
+              <div class="foto"><img src="./assets/menu/con_malta.jfif" alt="10 mini empanadas con salsa y malta" loading="lazy"></div>
+              <h3>10 mini empanadas, salsa y malta</h3>
+              <p class="price">$2.20</p>
+              <button class="btn btn-red w-100 js-add" type="button">Agregar</button>
+            </article>
+          </div>
+
+          <div class="col-sm-6 reveal">
+            <article class="combo-card" data-combo="c100">
+              <!-- FOTO: cambia src por la imagen de este combo (cuadrada), p. ej. ./img/combo-100.jpg -->
+              <div class="foto"><img src="./assets/menu/100.jfif" alt="100 mini empanadas" loading="lazy"></div>
+              <h3>100 mini empanadas</h3>
+              <p class="price">$15</p>
+              <button class="btn btn-red w-100 js-add" type="button">Agregar</button>
+            </article>
+          </div>
+
+          <div class="col-sm-6 reveal">
+            <article class="combo-card" data-combo="c200">
+              <!-- FOTO: cambia src por la imagen de este combo (cuadrada), p. ej. ./img/combo-200.jpg -->
+              <div class="foto"><img src="./assets/menu/200.jfif" alt="200 mini empanadas" loading="lazy"></div>
+              <h3>200 mini empanadas</h3>
+              <p class="price">$29</p>
+              <button class="btn btn-red w-100 js-add" type="button">Agregar</button>
+            </article>
+          </div>
+
+        </div>
+        <p class="note">Sabores: molida, pollo, queso, jamón y queso, caraota con queso, queso tocineta y maíz, y variadas.</p>
+      </div>
+
+      <!-- Resumen del pedido (lo dibuja script.js) -->
+      <div class="col-lg-5">
+        <aside class="order-box reveal" id="pedido" aria-live="polite">
+          <h3>Tu pedido</h3>
+          <div id="orderLines"><p class="empty">Aún no has agregado combos. Toca "Agregar" en el que quieras.</p></div>
+          <div class="order-total">Total estimado <strong id="orderTotal">$0.00</strong></div>
+          <div id="orderError" class="order-error" role="alert" hidden></div>
+          <label for="clientName" class="form-label mt-3">Tu nombre (opcional)</label>
+          <input id="clientName" class="form-control" type="text" placeholder="Ej: María">
+          <label for="orderNote" class="form-label mt-2">Nota o dirección (opcional)</label>
+          <textarea id="orderNote" class="form-control" rows="2" placeholder="Ej: retiro a las 7:30 AM"></textarea>
+          <button id="sendOrder" class="btn btn-gold btn-lg w-100 mt-3" type="button">Enviar pedido por WhatsApp</button>
+        </aside>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ESPECIALIDADES ============ -->
+<section id="especialidades" class="section">
+  <div class="container">
+    <h2 class="section-title reveal">Nuestras especialidades</h2>
+    <div class="row g-4">
+      <div class="col-md-4 reveal">
+        <article class="spec-card">
+          <div class="foto"><img src="./assets/especial/jamon_queso.jfif" alt="Mini empanada de jamon y queso" loading="lazy"></div>
+          <h3>Jamon y Queso</h3>
+          <p>Delisioso Jamon y Queso que se derrite en la boca.</p>
+        </article>
+      </div>
+      <div class="col-md-4 reveal">
+        <article class="spec-card">
+          <div class="foto"><img src="./assets/especial/carne_molida.jfif" alt="Mini empanada de carne molida" loading="lazy"></div>
+          <h3>De Carne Molida</h3>
+          <p>Carne molida sazonada con el mejor sabor.</p>
+        </article>
+      </div>
+      <div class="col-md-4 reveal">
+        <article class="spec-card">
+          <div class="foto"><img src="./assets/especial/pollo.jfif" alt="Mini empanada de pollo" loading="lazy"></div>
+          <h3>De pollo</h3>
+          <p>Preparadas con pollo y especias deliciosas.</p>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ RESEÑAS (CAPTURAS DE TIKTOK) ============ -->
+<section id="resenas" class="section section-alt">
+  <div class="container">
+    <h2 class="section-title reveal">¿Qué dicen los que ya vinieron?</h2>
+    <p class="section-sub reveal">Toca una captura para verla más grande.</p>
+    <div class="row g-3 g-md-4">
+      <div class="col-6 col-md-4 reveal"><button class="review" type="button" data-bs-toggle="modal" data-bs-target="#reviewModal"><img src="./assets/comentarios/1.jfif" alt="Reseña de TikTok 1" loading="lazy"><span class="tk">TikTok</span></button></div>
+      <div class="col-6 col-md-4 reveal"><button class="review" type="button" data-bs-toggle="modal" data-bs-target="#reviewModal"><img src="./assets/comentarios/2.jfif" alt="Reseña de TikTok 2" loading="lazy"><span class="tk">TikTok</span></button></div>
+      <div class="col-6 col-md-4 reveal"><button class="review" type="button" data-bs-toggle="modal" data-bs-target="#reviewModal"><img src="./assets/comentarios/3.jfif" alt="Reseña de TikTok 3" loading="lazy"><span class="tk">TikTok</span></button></div>
+      <div class="col-6 col-md-4 reveal"><button class="review" type="button" data-bs-toggle="modal" data-bs-target="#reviewModal"><img src="./assets/comentarios/4.jfif" alt="Reseña de TikTok 4" loading="lazy"><span class="tk">TikTok</span></button></div>
+      <div class="col-6 col-md-4 reveal"><button class="review" type="button" data-bs-toggle="modal" data-bs-target="#reviewModal"><img src="./assets/comentarios/5.jfif" alt="Reseña de TikTok 5" loading="lazy"><span class="tk">TikTok</span></button></div>
+      <div class="col-6 col-md-4 reveal"><button class="review" type="button" data-bs-toggle="modal" data-bs-target="#reviewModal"><img src="./assets/comentarios/6.jfif" alt="Reseña de TikTok 6" loading="lazy"><span class="tk">TikTok</span></button></div>
+    </div>
+  </div>
+</section>
+
+<!-- Modal para ampliar capturas -->
+<div class="modal fade" id="reviewModal" tabindex="-1" aria-label="Reseña ampliada" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered modal-lg">
+    <div class="modal-content bg-transparent border-0">
+      <button type="button" class="btn-close btn-close-white ms-auto mb-2" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+      <img id="reviewModalImg" src="" alt="" class="modal-img">
+    </div>
+  </div>
+</div>
+
+<!-- ============ UBICACIÓN Y HORARIOS ============ -->
+<section id="ubicacion" class="section">
+  <div class="container">
+    <h2 class="section-title reveal">Dónde y cuándo</h2>
+    <div class="row g-4">
+      <div class="col-md-6 reveal">
+        <div class="info-card">
+          <h3>Ubicación</h3>
+          <p id="direccion">Final Av. Yaracuy con Av. Los Baños diagonal a la residencia del gobernador, San Felipe, Yaracuy</p>
+          <div class="d-flex flex-wrap gap-2">
+            <a class="btn btn-red" target="_blank" rel="noopener" href="https://maps.app.goo.gl/9CRh2psYmgiha2fK6">Abrir en Google Maps</a>
+            <button class="btn btn-outline-brown" id="copyAddress" type="button">Copiar dirección</button>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6 reveal">
+        <div class="info-card">
+          <h3>Horarios</h3>
+          <ul class="hours">
+            <li><span>Mañana</span><strong>7:00 AM a 11:00 AM</strong></li>
+            <li><span>Tarde</span><strong>5:30 PM a 8:30 PM</strong></li>
+          </ul>
+          <a class="btn btn-gold js-wa" href="#" target="_blank" rel="noopener">Escribir por WhatsApp</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer">
+  <div class="container text-center">
+    <img src="./assets/logo.jpeg" alt="Logo Mini Empanadas Pa' los panas" class="footer-logo">
+    <p class="mb-1"><strong>Mini Empanadas Pa' los panas</strong></p>
+    <p class="mb-2">Final Av. Yaracuy con Av. Los Baños diagonal a la residencia del gobernador, San Felipe, Yaracuy</p>
+    <p class="mb-2"><a href="#" class="js-wa" target="_blank" rel="noopener">WhatsApp</a> &nbsp;|&nbsp; <a href="#menu">Menú</a> &nbsp;|&nbsp; <a href="#ubicacion">Ubicación</a></p>
+    <small>&copy; 2026 Hecho con cariño por dos hermanas.</small>
+  </div>
+</footer>
+
+<!-- Botón flotante de WhatsApp -->
+<a class="wa-float" href="#menu" aria-label="Ir al menú para hacer tu pedido">PIDE!</a>
+<!-- Aparece solo cuando ya agregaste combos; te lleva a tu pedido -->
+<a class="finish-float" id="finishBtn" href="#pedido" hidden>Culmina tu pedido</a>
+<div id="toast" class="toast-msg" role="status" hidden></div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="./script.js"></script>
+</body>
+</html>

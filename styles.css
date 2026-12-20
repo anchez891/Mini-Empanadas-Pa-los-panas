@@ -1,0 +1,196 @@
+/* ========== VARIABLES DE COLOR (del logo, sin azul) ========== */
+:root {
+  --crema: #fff3d6;
+  --crema-2: #ffe9b8;
+  --dorado: #f4b52b;
+  --dorado-osc: #d8921a;
+  --rojo: #c8281e;
+  --rojo-osc: #9d1c14;
+  --marron: #3d2312;
+  --marron-suave: #6a4930;
+  --radio: 22px;
+}
+
+/* ========== BASE ========== */
+html { scroll-behavior: smooth; scroll-padding-top: 76px; }
+body {
+  font-family: 'Nunito', system-ui, sans-serif;
+  background: var(--crema);
+  color: var(--marron);
+  line-height: 1.65;
+  overflow-x: hidden;
+}
+h1, h2, h3, .brand-text { font-family: 'Lilita One', 'Nunito', sans-serif; font-weight: 400; letter-spacing: .01em; }
+a { color: var(--rojo); }
+:focus-visible { outline: 3px solid var(--rojo); outline-offset: 3px; }
+
+/* ========== BOTONES ========== */
+.btn { font-weight: 800; border-radius: 999px; transition: transform .2s, box-shadow .2s, background .2s; }
+.btn:hover { transform: translateY(-2px); box-shadow: 0 8px 18px rgba(61,35,18,.22); }
+.btn-gold { background: var(--dorado); color: var(--marron); border: 2px solid var(--dorado-osc); }
+.btn-gold:hover { background: #ffc94d; color: var(--marron); }
+.btn-red { background: var(--rojo); color: #fff; border: 2px solid var(--rojo-osc); }
+.btn-red:hover { background: var(--rojo-osc); color: #fff; }
+.btn-outline-brown { border: 2px solid var(--marron); color: var(--marron); background: transparent; }
+.btn-outline-brown:hover { background: var(--marron); color: var(--crema); }
+
+/* ========== NAVBAR ========== */
+.navbar { background: rgba(255,243,214,.94); backdrop-filter: blur(8px); border-bottom: 3px solid var(--dorado); transition: box-shadow .3s; }
+.navbar.scrolled { box-shadow: 0 6px 20px rgba(61,35,18,.18); }
+.nav-logo { width: 46px; height: 46px; border-radius: 50%; object-fit: cover; }
+.brand-text { color: var(--rojo); font-size: 1.35rem; }
+.nav-link { color: var(--marron) !important; font-weight: 800; position: relative; }
+.nav-link::after { content: ""; position: absolute; left: 12px; right: 12px; bottom: 2px; height: 3px; background: var(--rojo); transform: scaleX(0); transition: transform .25s; border-radius: 3px; }
+.nav-link:hover::after, .nav-link.active::after { transform: scaleX(1); }
+.navbar-toggler { border: 2px solid var(--marron); }
+@media (max-width: 991px) {
+  .navbar-collapse { padding: 12px 0 16px; text-align: center; }
+  .navbar-collapse .btn { margin-top: 8px; }
+}
+
+/* ========== HERO ========== */
+.hero { padding: 130px 0 70px; background: radial-gradient(circle at 80% 20%, var(--crema-2), transparent 55%), var(--crema); }
+.hero h1 { font-size: clamp(2.1rem, 5.4vw, 3.8rem); line-height: 1.08; margin: 16px 0; color: var(--marron); }
+.hero .lead { font-size: 1.15rem; max-width: 34em; }
+.badge-red { display: inline-block; background: var(--rojo); color: #fff; font-weight: 800; padding: 6px 16px; border-radius: 999px; font-size: .9rem; }
+.hero-logo { width: min(360px, 78vw); border-radius: 50%; box-shadow: 0 18px 40px rgba(61,35,18,.3), 0 0 0 8px var(--dorado); animation: flota 4.5s ease-in-out infinite; }
+@keyframes flota { 0%,100% { transform: translateY(0) rotate(-1.5deg); } 50% { transform: translateY(-12px) rotate(1.5deg); } }
+
+/* ========== SECCIONES ========== */
+.section { padding: 84px 0; }
+.section-alt { background: var(--crema-2); }
+.section-title { font-size: clamp(1.9rem, 4vw, 2.7rem); color: var(--rojo); margin-bottom: 10px; }
+.section-title::after { content: ""; display: block; width: 74px; height: 6px; background: var(--dorado); border-radius: 6px; margin-top: 8px; }
+.section-sub { color: var(--marron-suave); margin-bottom: 28px; }
+.note { margin-top: 18px; color: var(--marron-suave); font-size: .95rem; }
+
+/* ========== HISTORIA ========== */
+.quote { margin: 0 0 16px; padding: 18px 22px; background: #fff9e8; border-left: 8px solid var(--rojo); border-radius: 0 var(--radio) var(--radio) 0; box-shadow: 0 6px 16px rgba(61,35,18,.1); transition: transform .25s; }
+.quote:hover { transform: translateX(6px); }
+.quote span { display: block; font-family: 'Lilita One', sans-serif; font-size: 1.4rem; color: var(--rojo); }
+
+/* ========== FOTOS CUADRADAS ========== */
+.foto { aspect-ratio: 1 / 1; border-radius: var(--radio); overflow: hidden; background: var(--crema-2); margin-bottom: 14px; }
+.foto img { width: 100%; height: 100%; object-fit: cover; transition: transform .4s; }
+
+/* ========== TARJETAS DE COMBO Y ESPECIALIDAD ========== */
+.combo-card, .spec-card, .info-card { background: #fffaf0; border: 2px solid var(--dorado); border-radius: var(--radio); padding: 16px; height: 100%; box-shadow: 0 8px 20px rgba(61,35,18,.1); transition: transform .25s, box-shadow .25s; }
+.combo-card:hover, .spec-card:hover { transform: translateY(-6px); box-shadow: 0 16px 30px rgba(61,35,18,.2); }
+.combo-card:hover .foto img, .spec-card:hover .foto img { transform: scale(1.06); }
+.combo-card h3, .spec-card h3, .info-card h3 { font-size: 1.3rem; }
+.price { font-family: 'Lilita One', sans-serif; font-size: 2rem; color: var(--rojo); margin: 0 0 8px; }
+.info-card { padding: 26px; }
+
+/* ========== CAJA DE PEDIDO ========== */
+.order-box { position: sticky; top: 92px; background: #fffaf0; border: 3px solid var(--rojo); border-radius: var(--radio); padding: 22px; box-shadow: 0 14px 30px rgba(61,35,18,.18); }
+.order-box h3 { color: var(--rojo); }
+.empty { color: var(--marron-suave); }
+.line { border-bottom: 2px dashed var(--dorado); padding: 12px 0; }
+.line-head { display: flex; justify-content: space-between; gap: 8px; font-weight: 800; }
+.line-sub { font-size: .9rem; color: var(--marron-suave); }
+.qty { display: inline-flex; align-items: center; gap: 6px; }
+.qty button { width: 32px; height: 32px; border-radius: 50%; border: 2px solid var(--marron); background: #fff; font-weight: 800; line-height: 1; transition: background .2s; }
+.qty button:hover { background: var(--dorado); }
+.flavors { display: grid; grid-template-columns: 1fr 1fr; gap: 6px 12px; margin-top: 8px; }
+.flavors .fl { display: flex; justify-content: space-between; align-items: center; gap: 6px; font-size: .88rem; }
+.flavors.off { opacity: .4; pointer-events: none; }
+.line .form-check { margin-top: 8px; font-weight: 700; }
+.order-total { display: flex; justify-content: space-between; font-size: 1.2rem; margin-top: 14px; }
+.order-total strong { color: var(--rojo); font-family: 'Lilita One', sans-serif; font-size: 1.7rem; }
+.order-error { margin-top: 10px; background: #ffe0dc; color: var(--rojo-osc); border: 2px solid var(--rojo); border-radius: 12px; padding: 10px 14px; font-weight: 700; }
+.shake { animation: shake .4s; }
+@keyframes shake { 25% { transform: translateX(-6px); } 75% { transform: translateX(6px); } }
+.pop { animation: pop .35s; }
+@keyframes pop { 50% { transform: scale(1.04); } }
+
+/* ========== RESEÑAS ========== */
+.review { position: relative; display: block; width: 100%; padding: 0; border: 0; background: none; border-radius: var(--radio); overflow: hidden; box-shadow: 0 8px 22px rgba(61,35,18,.22); transition: transform .25s; }
+.review:hover { transform: scale(1.03) rotate(-.6deg); }
+.review img { display: block; width: 100%; aspect-ratio: 1 / 1; object-fit: cover; border-radius: var(--radio); }
+.tk { position: absolute; left: 10px; bottom: 10px; background: var(--marron); color: var(--crema); font-size: .75rem; font-weight: 800; padding: 3px 12px; border-radius: 999px; }
+.modal-img { width: 100%; max-height: 82vh; object-fit: contain; border-radius: var(--radio); }
+
+/* ========== HORARIOS ========== */
+.hours { list-style: none; padding: 0; margin: 0 0 16px; }
+.hours li { display: flex; justify-content: space-between; padding: 10px 0; border-bottom: 2px dashed var(--dorado); }
+
+/* ========== FOOTER ========== */
+.footer { background: var(--marron); color: var(--crema); padding: 44px 0 90px; }
+.footer a { color: var(--dorado); font-weight: 800; }
+.footer-logo { width: 90px; border-radius: 50%; margin-bottom: 12px; }
+
+/* ========== WHATSAPP FLOTANTE Y AVISO ========== */
+.wa-float { position: fixed; right: 16px; bottom: 16px; z-index: 1030; background: var(--rojo); color: #fff; font-weight: 800; padding: 12px 22px; border-radius: 999px; text-decoration: none; box-shadow: 0 8px 20px rgba(0,0,0,.3); transition: transform .2s; }
+.wa-float:hover { transform: scale(1.06); color: #fff; }
+.toast-msg { position: fixed; left: 50%; bottom: 80px; transform: translateX(-50%); z-index: 1040; background: var(--marron); color: var(--crema); padding: 10px 22px; border-radius: 999px; font-weight: 800; }
+
+/* ========== ANIMACIÓN AL HACER SCROLL ========== */
+.reveal { opacity: 0; transform: translateY(26px); transition: opacity .6s ease, transform .6s ease; }
+.reveal.visible { opacity: 1; transform: none; }
+
+@media (max-width: 991px) { .order-box { position: static; } .section { padding: 64px 0; } .hero { padding-top: 110px; } }
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+  .reveal { opacity: 1; transform: none; }
+}
+
+/* ========== NUEVO: FOTO DE LAS HERMANAS ========== */
+.hermanas { margin: 22px 0 0; max-width: 240px; }
+.hermanas .foto { border: 4px solid var(--dorado); transform: rotate(-2deg); box-shadow: 0 10px 22px rgba(61,35,18,.22); margin-bottom: 10px; }
+.hermanas figcaption { font-family: 'Lilita One', sans-serif; color: var(--rojo); font-size: 1.1rem; }
+
+/* ========== NUEVO: SABORES, BOTONES FLOTANTES ========== */
+.line-sub.ok { font-weight: 800; color: var(--marron); }
+.wa-float { bottom: max(16px, env(safe-area-inset-bottom)); }
+.wa-float[hidden], .finish-float[hidden] { display: none; }
+.finish-float { position: fixed; right: 16px; bottom: max(16px, env(safe-area-inset-bottom)); z-index: 1030; display: inline-flex; align-items: center; justify-content: center; background: var(--dorado); color: var(--marron); border: 3px solid var(--rojo); font-weight: 800; padding: 12px 22px; border-radius: 999px; text-decoration: none; box-shadow: 0 8px 20px rgba(0,0,0,.3); animation: latido 1.8s ease-in-out infinite; }
+.finish-float:hover { color: var(--marron); background: #ffc94d; }
+@keyframes latido { 0%,100% { transform: scale(1); } 50% { transform: scale(1.06); } }
+.form-control { font-size: 16px; } /* evita el zoom automático en iPhone */
+
+/* ========== NUEVO: MEJORAS PARA TABLET Y CELULAR ========== */
+@media (max-width: 991.98px) {
+  .hero .row > .col-lg-5 { order: -1; }       /* el logo va primero */
+  .hero-logo { width: min(260px, 64vw); box-shadow: 0 14px 30px rgba(61,35,18,.3), 0 0 0 6px var(--dorado); }
+  .navbar-collapse { max-height: calc(100vh - 72px); overflow-y: auto; }
+  .navbar-collapse .btn { width: 100%; }
+}
+@media (max-width: 575.98px) {
+  html { scroll-padding-top: 68px; }
+  .container { padding-left: 18px; padding-right: 18px; }
+  .nav-logo { width: 40px; height: 40px; }
+  .brand-text { font-size: 1.1rem; }
+  .hero { padding: 92px 0 40px; }
+  .hero .lead { font-size: 1.02rem; }
+  .hero .btn-lg { width: 100%; }
+  .section { padding: 48px 0; }
+  .section-sub { margin-bottom: 20px; }
+  .quote { padding: 14px 16px; }
+  .quote span { font-size: 1.2rem; }
+  .hermanas { margin-left: auto; margin-right: auto; }
+  .hermanas figcaption { text-align: center; }
+
+  /* Combos en horizontal: foto a la izquierda, datos a la derecha */
+  .combo-card { display: grid; grid-template-columns: 104px 1fr; grid-template-areas: "foto titulo" "foto precio" "foto boton"; gap: 0 14px; align-items: center; padding: 12px; }
+  .combo-card .foto { grid-area: foto; margin: 0; }
+  .combo-card h3 { grid-area: titulo; font-size: 1.02rem; margin: 0; line-height: 1.2; }
+  .combo-card .price { grid-area: precio; font-size: 1.5rem; margin: 2px 0 6px; }
+  .combo-card .btn { grid-area: boton; padding: 6px 10px; }
+  .combo-card:hover { transform: none; }
+
+  /* Caja de pedido más cómoda para tocar */
+  .order-box { padding: 16px; }
+  .qty button { width: 38px; height: 38px; font-size: 1.1rem; }
+  .flavors { grid-template-columns: 1fr; gap: 8px; }
+  .flavors .fl { font-size: .95rem; }
+  .info-card { padding: 20px; }
+  .info-card .btn { flex: 1 1 100%; }
+  .hours li { flex-wrap: wrap; gap: 2px 10px; }
+  .footer { padding-bottom: 96px; }
+
+  /* Botones flotantes y aviso */
+  .wa-float { right: 12px; padding: 12px 20px; }
+  .finish-float { left: 12px; right: 12px; bottom: max(12px, env(safe-area-inset-bottom)); }
+  .toast-msg { bottom: 84px; max-width: 90vw; text-align: center; }
+}
